@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Google Ads explained</title>
+<meta name="claude:search" content="A one-page visual explainer of Google Ads for beginners. Charts the campaign, ad group, keyword and ad structure, shows how a text ad appears on a search, then covers Performance Max, Demand Gen and Display with targeting rules and drawn ad placements for a made-up running shoe shop. White page with yellow highlights. Also a Google Ads 101 or campaign types guide.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#f2f4f5);--mute:light-dark(#535c66,#aab3bc);--line:light-dark(#cfd5da,#39424b);--soft:light-dark(#f1f3f4,#1a2027);--y:#ffd84a;--link:light-dark(#0b57b7,#8fc1ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(32px,5vw,68px) max(5vw,16px)}section>*,header>*,footer>*{max-width:1180px;margin-inline:auto}
+h1,h2,h3,p,ul{margin-top:0}h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}h3{font-size:19px;line-height:1.3;margin-bottom:8px}
+.lead{font-size:18px;color:var(--mute);margin-bottom:28px}.lead span{display:block;max-width:66ch}
+a{color:var(--link)}.small{font-size:14px;color:var(--mute)}.hi{background:var(--y);color:#101418}
+section+section{border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="shoe"><path d="M17 55Q14 66 26 66H98Q110 66 107 55Z" fill="#fff"/><path d="M17 60H108Q107 66 98 66H26Q16 66 17 60Z" fill="#101418"/><path d="M19 56L21 30Q27 24 34 31Q41 39 50 35L58 25Q62 21 67 27L85 43Q105 46 107 56Z" fill="#12646b"/><path d="M85 43Q105 46 107 56H88Q82 50 85 43Z" fill="#0b464b"/><path d="M19 56L20.500 38Q30 48 34 56Z" fill="#0b464b"/><path d="M40 56L60 36L68 36L52 56Z" fill="#ffd84a"/><path d="M58 32L66 27M63 36L71 31M68 40L76 35" stroke="#fff" stroke-width="2.400" stroke-linecap="round"/></g>
+<g id="shot"><path d="M-200-200H320V280H-200Z" fill="#ff7f61"/><circle cx="82" cy="24" r="24" fill="#ffd0a6"/><path d="M-200 62Q-40 30 10 50Q50 34 84 50Q130 32 320 60V280H-200Z" fill="#d9583d"/><path d="M-200 67H320V280H-200Z" fill="#8f3223"/><use href="#shoe"/></g>
+<g id="shot2"><path d="M-200-200H320V280H-200Z" fill="#a9dce0"/><path d="M-200 60Q0 10 40 44Q80 12 320 60V280H-200Z" fill="#5fb0b7"/><path d="M-200 66H320V280H-200Z" fill="#e9f4f3"/><use href="#shoe"/></g>
+</defs></svg>
+
+<style>
+.tree{display:grid;gap:0;margin-top:28px}
+.node{border:2px solid var(--ink);padding:14px 18px;background:var(--bg)}
+.node b{display:block;font-size:18px;line-height:1.3}.node span{font-size:15px}
+.acct{border-width:1px;border-color:var(--line);text-align:center;padding:8px}
+.camp.hi{background:var(--y)}.camp{max-width:620px;width:100%;margin-inline:auto;text-align:center}
+.v{width:2px;height:24px;background:var(--ink);margin-inline:auto}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.br{position:relative;padding-top:24px}.br::before{content:"";position:absolute;top:0;height:2px;background:var(--ink);width:calc(50% + 12px)}
+.br:first-child::before{left:50%}.br:last-child::before{right:50%}.br::after{content:"";position:absolute;top:0;left:calc(50% - 1px);width:2px;height:24px;background:var(--ink)}
+.leaf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.leaf .node{border-width:1px;font-size:15px}
+.leaf ul{list-style:none;padding:0;margin:6px 0 0}.leaf li{padding:4px 0;font-size:15px;line-height:1.4}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr);gap:0}.br::before{display:none}.br:last-child{padding-top:28px}.br:last-child::after{display:none}.leaf{gap:8px}.leaf .node{padding:12px}}
+</style>
+<header>
+<h1>How Google Ads works</h1>
+<p class="lead"><span>A campaign holds the budget. Ad groups split it into themes. Inside each theme, keywords decide when you can appear and ads decide what people see.</span></p>
+<div class="tree">
+<div class="node acct"><span>Account: login and billing for the business</span></div><div class="v"></div>
+<div class="node camp hi"><b>Campaign: Running shoes</b><span>Sets the budget, locations and where ads can appear</span></div><div class="v"></div>
+<div class="two">
+<div class="br"><div class="node"><b>Ad group: Trail shoes</b><span>One tight theme</span></div><div class="v"></div>
+<div class="leaf"><div class="node"><b>Keywords</b><ul><li>trail running shoes</li><li>waterproof trail shoes</li><li>shoes for muddy runs</li></ul></div><div class="node"><b>Ads</b><ul><li>"Trail Shoes Built for Mud"</li><li>Sends people to the trail shoe page</li></ul></div></div></div>
+<div class="br"><div class="node"><b>Ad group: Marathon shoes</b><span>A different theme</span></div><div class="v"></div>
+<div class="leaf"><div class="node"><b>Keywords</b><ul><li>marathon running shoes</li><li>long distance shoes</li><li>race day shoes</li></ul></div><div class="node"><b>Ads</b><ul><li>"Marathon Shoes for Race Day"</li><li>Sends people to the marathon page</li></ul></div></div></div>
+</div></div>
+<p class="small" style="margin-top:24px">Northline Running is a made-up shop used for every example on this page. Structure: <a href="https://support.google.com/google-ads/answer/1704396?hl=en">Google Ads Help, account organization</a></p>
+</header>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0;list-style:none;margin:0 auto 36px;border:1px solid var(--line)}
+.steps li{padding:18px}.steps li+li{border-left:1px solid var(--line)}.steps b{display:block;font-size:18px;margin-bottom:4px}.steps span{font-size:15px;line-height:1.45;display:block}
+.serp{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:32px;align-items:start}
+.scr{background:#fff;color:#202428;border:1px solid var(--line);border-radius:14px;padding:20px}
+.q{border:1px solid #c9ced3;border-radius:30px;padding:10px 18px;font-size:16px;margin-bottom:20px}
+.ad .h{color:#1a3fae;font-size:20px;line-height:1.3;margin:6px 0}.ad p{margin:0 0 10px;font-size:15px}
+.biz{display:flex;gap:10px;align-items:center;font-size:14px;line-height:1.3}.logo{width:32px;height:32px;border-radius:50%;background:#12646b;color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.sl{display:flex;flex-wrap:wrap;gap:6px 18px;color:#1a3fae;font-size:15px}
+.n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#ffd84a;color:#101418;font-size:13px;font-weight:800;vertical-align:middle;flex:none}
+.org{border-top:1px solid #e3e6e8;margin-top:18px;padding-top:16px;color:#68707a;font-size:14px}.org i{display:block;height:9px;background:#e6e9eb;margin-top:8px}
+.key{list-style:none;padding:0;margin:0}.key li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45}
+.mt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}.mt div{border-top:4px solid var(--ink);padding-top:12px}.mt p{font-size:15px;margin-bottom:6px}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:nth-child(3){border-left:0}.steps li:nth-child(n+3){border-top:1px solid var(--line)}.serp,.mt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="search">
+<h2>Search: text ads that answer a question</h2>
+<p class="lead"><span>Someone types what they want. If it matches your keywords, your ad enters an auction that runs in that moment.</span></p>
+<ol class="steps"><li><b>Search</b><span>A person types "waterproof trail shoes"</span></li><li><b>Match</b><span>Google finds ads whose keywords match</span></li><li><b>Auction</b><span>Bid, ad quality, search context and expected impact of assets set the Ad Rank</span></li><li class="hi"><b>Ad shows</b><span>Ad Rank decides if you show, and where</span></li></ol>
+<div class="serp"><div class="scr"><div class="q">waterproof trail shoes</div>
+<div class="ad"><b style="font-size:14px">Sponsored</b> <span class="n">1</span><div class="biz" style="margin-top:10px"><span class="logo">N</span><span>Northline Running<br>northline.example/trail</span><span class="n">2</span></div>
+<div class="h">Trail Shoes Built for Mud | Waterproof Trail Runners <span class="n">3</span></div>
+<p>Grip that holds on wet rock and roots. Try them for 60 days and send them back free. <span class="n">4</span></p>
+<div class="sl"><span>Men's trail</span><span>Women's trail</span><span>Find your size</span><span>Store hours</span><span class="n">5</span></div></div>
+<div class="org">Unpaid results follow<i style="width:62%"></i><i style="width:88%"></i><i style="width:74%"></i></div></div>
+<ul class="key"><li><span class="n">1</span><span>The label that marks it as paid</span></li><li><span class="n">2</span><span>Business name (up to 25 characters) and logo</span></li><li><span class="n">3</span><span>Headlines: you write up to 15, at 30 characters each. Google picks the mix for each search</span></li><li><span class="n">4</span><span>Descriptions: you write up to 4, at 90 characters each</span></li><li><span class="n">5</span><span>Extra assets such as links to specific pages, call buttons or location</span></li></ul></div>
+<div class="mt"><div><h3>Exact match</h3><p>Searches with the same meaning as the keyword.</p><p class="small">[trail running shoes]</p></div><div><h3>Phrase match</h3><p>Searches that include the keyword's meaning.</p><p class="small">"trail running shoes"</p></div><div><h3>Broad match</h3><p>Searches related to the keyword. This is the default and the widest reach.</p><p class="small">trail running shoes</p></div></div>
+<p class="small" style="margin-top:28px">Sources: <a href="https://support.google.com/google-ads/answer/142918?hl=en">auction</a>, <a href="https://support.google.com/google-ads/answer/1722122?hl=en">Ad Rank</a>, <a href="https://support.google.com/google-ads/answer/17092074?hl=en">Search ad specs</a>, <a href="https://support.google.com/google-ads/answer/1704371?hl=en">keyword matching</a></p>
+</section>
+
+<style>
+.cmp{width:100%;border-collapse:collapse;font-size:15px}.cmp th,.cmp td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid var(--line);line-height:1.45}.cmp thead th{border-bottom:2px solid var(--ink);font-size:17px}.cmp tbody th{width:19%}
+@media(max-width:640px){.cmp thead{display:none}.cmp tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.cmp th,.cmp td{display:block;border:0;padding:4px 0}.cmp tbody th{width:auto;font-size:18px}.cmp td::before{content:attr(data-l);display:block;font-weight:700;font-size:14px;color:var(--mute)}}
+</style>
+<section id="compare">
+<h2>The other three reach beyond the search box</h2>
+<p class="lead"><span>Search waits for a question. These campaign types can also reach people while they watch, scroll, read email or browse.</span></p>
+<table class="cmp"><thead><tr><th></th><th>You bring</th><th>Who picks the audience</th><th>Where it runs</th></tr></thead><tbody>
+<tr><th>Search</th><td data-l="You bring">Keywords and text</td><td data-l="Who picks the audience">The person's own search, matched to your keywords</td><td data-l="Where it runs">Google results and search partners</td></tr>
+<tr><th>Performance Max</th><td data-l="You bring">A goal, plus text, images and video</td><td data-l="Who picks the audience">Google's AI. You give hints</td><td data-l="Where it runs">All six channels: Search, YouTube, Discover, Gmail, Maps, Display</td></tr>
+<tr><th>Demand Gen</th><td data-l="You bring">Images, video, carousels and an audience</td><td data-l="Who picks the audience">You start with an audience. Google can widen it</td><td data-l="Where it runs">YouTube, Discover, Gmail, Maps, Display. You can choose which</td></tr>
+<tr><th>Display</th><td data-l="You bring">Images and short text</td><td data-l="Who picks the audience">You choose people or pages. Google can widen it</td><td data-l="Where it runs">Websites, apps, YouTube and Gmail</td></tr>
+</tbody></table>
+</section>
+
+<style>
+.chain{display:flex;flex-wrap:wrap;gap:8px 0;align-items:center;margin-bottom:32px;font-weight:700;font-size:15px}.chain span{border:2px solid var(--ink);padding:8px 14px}.chain i{width:26px;height:2px;background:var(--ink)}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:40px}.tg>div{border-top:4px solid var(--ink);padding-top:14px}.tg ul{padding-left:18px;margin:0;font-size:15px}.tg li{margin-bottom:6px;line-height:1.45}
+.tg .hi{border:0;padding:16px 18px}
+.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:24px 20px}.w3{grid-template-columns:repeat(6,minmax(0,1fr))}.w5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1100px){.w3{grid-template-columns:repeat(3,minmax(0,1fr))}.w5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.w3,.w5{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}
+figure{margin:0}figcaption{font-size:14px;line-height:1.4;margin-top:10px;color:var(--mute)}figcaption b{display:block;color:var(--ink);font-size:16px}
+.ph{height:310px;border:2px solid #101418;border-radius:20px;background:#fff;color:#202428;overflow:hidden;position:relative;font-size:13px;line-height:1.3;display:flex;flex-direction:column}
+:root[data-theme=dark] .ph{border-color:#6c7782}
+.ph .g{background:#e8ebed;flex:none;margin:8px 10px;height:9px}.ph .box{background:#e8ebed;flex:none;margin:0 10px 8px}
+.ph .u{border:2px solid #e0a800;margin:6px;background:#fff;flex:none}.ph .t{padding:7px 8px}.ph .t b{display:block}.ph svg{display:block;width:100%}
+.btn{display:inline-block;background:#12646b;color:#fff;padding:4px 10px;margin-top:6px;font-weight:700}
+.ph .bar{padding:9px 10px;border-bottom:1px solid #e3e6e8;font-weight:700;flex:none}
+@media(max-width:760px){.tg{grid-template-columns:minmax(0,1fr);gap:20px}.chain{flex-direction:column;align-items:flex-start;gap:0}.chain i{width:2px;height:14px;margin-left:24px}}
+</style>
+<section id="pmax">
+<h2>Performance Max: one campaign, every channel</h2>
+<p class="lead"><span>You set a goal, such as sales, and hand over the parts. Google builds the ads, picks the channel and bids for the people most likely to convert.</span></p>
+<div class="chain"><span>Campaign: goal + budget</span><i></i><span>Asset group: one theme</span><i></i><span class="hi">Text, images, video + signals</span></div>
+<div class="tg"><div class="hi"><h3>Targeting: signals, which are hints</h3><p style="margin:0;font-size:15px">Google starts from your signals, then can show ads to people outside them if they look likely to convert.</p></div>
+<div><h3>What you can suggest</h3><ul><li>Audience signals: customer lists, site visitors, interests</li><li>Search themes: up to 50 phrases per asset group</li><li>Your landing pages and product feed</li></ul></div>
+<div><h3>What you can restrict</h3><ul><li>Location and language</li><li>Negative keywords and brand exclusions</li><li>Age and device. Gender was announced as a beta</li><li>Placement exclusions</li></ul></div></div>
+<h3>Same shoe, six placements from one asset group</h3>
+<p class="small">Yellow outline marks the ad. Simplified drawings; real layouts vary.</p>
+<div class="wall w3">
+<figure><div class="ph"><div class="bar">trail shoes</div><div class="u"><div class="t"><small>Sponsored</small><b style="color:#1a3fae;font-size:15px">Trail Shoes Built for Mud</b>Grip that holds on wet rock. Free 60 day returns.</div></div><div class="g"></div><div class="g" style="width:70%"></div><div class="g"></div><div class="g" style="width:55%"></div></div><figcaption><b>Search</b>Text ad above results</figcaption></figure>
+<figure><div class="ph"><div class="box" style="height:128px;margin:0"></div><div class="u"><svg viewBox="0 14 120 62" preserveAspectRatio="xMidYMid slice"><use href="#shot"/></svg><div class="t"><b>Built for mud</b><small>Sponsored · Northline</small></div></div><div class="g"></div></div><figcaption><b>YouTube</b>Video or image in the feed</figcaption></figure>
+<figure><div class="ph"><div class="bar">For you</div><div class="u"><svg viewBox="0 0 120 88" preserveAspectRatio="xMidYMid slice"><use href="#shot2"/></svg><div class="t"><b>Find your trail shoe</b><small>Sponsored · Northline</small></div></div><div class="g"></div><div class="g" style="width:60%"></div></div><figcaption><b>Discover</b>Card in the Google app feed</figcaption></figure>
+<figure><div class="ph"><div class="bar">Promotions</div><div class="u"><div class="t"><small>Sponsored</small><b>Northline Running</b>New trail shoes are in</div><svg viewBox="0 18 120 54" preserveAspectRatio="xMidYMid slice"><use href="#shot"/></svg></div><div class="g"></div><div class="g" style="width:80%"></div><div class="g"></div></div><figcaption><b>Gmail</b>Looks like a message in the inbox tabs</figcaption></figure>
+<figure><div class="ph"><svg viewBox="0 0 120 105" style="flex:none"><path d="M0 0H120V105H0Z" fill="#e8ebed"/><path d="M-5 30L125 62M40-5L62 110M95-5L88 110" stroke="#fff" stroke-width="7"/><path d="M66 58C54 44 54 32 66 32S78 44 66 58Z" fill="#12646b"/><circle cx="66" cy="42" r="4" fill="#fff"/></svg><div class="u"><div class="t"><small>Sponsored</small><b>Northline Running</b>Open until 7 PM<br><span class="btn">Directions</span></div></div></div><figcaption><b>Maps</b>Promoted store or pin</figcaption></figure>
+<figure><div class="ph"><div class="bar">Daily Trail News</div><div class="g"></div><div class="g" style="width:75%"></div><div class="u"><svg viewBox="0 0 120 74" preserveAspectRatio="xMidYMid slice"><use href="#shot2"/></svg><div class="t"><b>Trail shoes for mud</b><span class="btn">Shop now</span></div></div><div class="g"></div></div><figcaption><b>Display</b>Banner inside a site or app</figcaption></figure>
+</div>
+<p style="margin-top:28px"><b>How it sits beside Search:</b> if a search matches one of your exact match keywords, the Search campaign gets priority over Performance Max.</p>
+<p class="small">See Google's own examples: <a href="https://support.google.com/google-ads/answer/16683501?hl=en">ad mockups for all six channels</a>. Rules: <a href="https://support.google.com/google-ads/answer/10724817?hl=en">about Performance Max</a>, <a href="https://support.google.com/google-ads/answer/14530785?hl=en">audience signals</a>, <a href="https://support.google.com/google-ads/answer/16451273">controls</a></p>
+</section>
+
+<section id="demandgen">
+<h2>Demand Gen: visual ads in feeds and video</h2>
+<p class="lead"><span>Closest to running ads on social media. You pick an audience and lead with strong images and video to create interest.</span></p>
+<div class="chain"><span>Campaign: goal + budget</span><i></i><span>Ad group: one audience</span><i></i><span class="hi">Image, video or carousel ads</span></div>
+<div class="tg"><div class="hi"><h3>Targeting: start with an audience</h3><p style="margin:0;font-size:15px">Each ad group gets its own audience and creative. Optimized targeting lets Google look beyond it for more people likely to convert.</p></div>
+<div><h3>Audiences you can use</h3><ul><li>Your data: site visitors, app users, customer lists, YouTube viewers</li><li>Lookalikes: people similar to a list you provide</li><li>Custom segments built from search terms, sites and apps</li><li>In-market, interests, life events, demographics</li></ul></div>
+<div><h3>Channels you can choose</h3><ul><li>YouTube in-stream, in-feed and Shorts</li><li>Discover</li><li>Gmail</li><li>Maps</li><li>Google Display Network</li></ul></div></div>
+<p style="margin-bottom:32px"><b>Changing now:</b> during 2026 Google has been moving lookalikes from a strict limit to a suggestion, with an opt-out to keep the old behavior.</p>
+<h3>What the ads look like</h3>
+<p class="small">Yellow outline marks the ad. Simplified drawings; real layouts vary.</p>
+<div class="wall w5">
+<figure><div class="ph" style="background:#ff7f61"><svg viewBox="0 0 110 196" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;height:100%"><g transform="translate(-7 52)"><use href="#shot"/></g></svg><div style="position:absolute;inset:0;border:3px solid #ffd84a;border-radius:17px;color:#fff;padding:14px;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:17px">Mud is the point.</b><small>Sponsored · Northline</small><span class="btn" style="background:#fff;color:#101418;align-self:start">Shop now</span></div></div><figcaption><b>YouTube Shorts</b>Vertical 9:16 video or image, 1080 x 1920</figcaption></figure>
+<figure><div class="ph"><div class="u" style="margin:0"><div style="position:relative"><svg viewBox="0 0 120 80"><use href="#shot"/></svg><span style="position:absolute;right:6px;bottom:6px;background:#101418;color:#fff;padding:3px 8px">Skip</span></div><div class="t" style="display:flex;justify-content:space-between;align-items:center;gap:6px"><b>Northline</b><span class="btn" style="margin:0">Shop</span></div></div><div class="g" style="margin-top:14px"></div><div class="g" style="width:60%"></div><div class="box" style="height:60px;margin-top:8px"></div></div><figcaption><b>YouTube in-stream</b>Video around other videos, 10 seconds or longer</figcaption></figure>
+<figure><div class="ph"><div class="box" style="height:84px;margin:0"></div><div class="u"><svg viewBox="0 12 120 63" preserveAspectRatio="xMidYMid slice"><use href="#shot2"/></svg><div class="t"><b>Trail shoes that grip</b><small>Sponsored · Northline</small></div></div><div class="g"></div><div class="g" style="width:60%"></div></div><figcaption><b>YouTube in-feed</b>Horizontal 1.91:1 image, 1200 x 628, or video</figcaption></figure>
+<figure><div class="ph"><div class="bar">For you</div><div class="u" style="margin-right:0;border-right:0"><div style="display:grid;grid-template-columns:78% 78%;gap:6px;overflow:hidden"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><g transform="translate(-12 14)"><use href="#shot"/></g></svg><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><g transform="translate(-12 14)"><use href="#shot2"/></g></svg></div><div class="t"><b>Pick your terrain</b><small>Sponsored · Northline</small></div></div><div class="g"></div><div class="g" style="width:70%"></div></div><figcaption><b>Discover carousel</b>2 to 10 swipeable cards, square 1:1 shown</figcaption></figure>
+<figure><div class="ph"><div class="bar">Promotions</div><div class="u"><div class="t"><small>Sponsored</small><b>Northline Running</b>Your next trail shoe</div><svg viewBox="0 0 120 76" preserveAspectRatio="xMidYMid slice"><use href="#shot2"/></svg></div><div class="g"></div><div class="g" style="width:80%"></div></div><figcaption><b>Gmail</b>Image ad in the Promotions and Social tabs</figcaption></figure>
+</div>
+<p class="small" style="margin-top:28px">See Google's own examples: <a href="https://support.google.com/google-ads/answer/17140672?hl=en">image and carousel mockups by placement</a>, <a href="https://business.google.com/us/ad-solutions/demand-generation/">Demand Gen gallery</a>. Rules: <a href="https://support.google.com/google-ads/answer/15594567?hl=en">audiences</a>, <a href="https://support.google.com/google-ads/answer/15973205?hl=en">channel controls</a>, <a href="https://support.google.com/google-ads/answer/13541369?hl=en">lookalikes</a></p>
+</section>
+
+<style>
+.site{border:1px solid var(--line);background:#fff;color:#202428;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px}
+.site .top{grid-column:1/-1}.b{border:2px solid #e0a800;display:flex;overflow:hidden;background:#fff;font-size:14px;line-height:1.3}.b svg{display:block}
+.site .ln{height:10px;background:#e8ebed;margin-bottom:12px}.site h4{font-size:22px;line-height:1.2;margin:0 0 14px}.sz{font-size:13px;color:#535c66;margin:6px 0 0}
+@media(max-width:700px){.site{grid-template-columns:minmax(0,1fr);padding:12px}.site .side{max-width:300px}}
+</style>
+<section id="display">
+<h2>Display: banners across websites and apps</h2>
+<p class="lead"><span>You upload images, a logo and short text. Google resizes them to fit ad spaces on sites and apps, plus YouTube and Gmail.</span></p>
+<div class="chain"><span>Campaign: goal + budget</span><i></i><span>Ad group: people or pages</span><i></i><span class="hi">Responsive display ads</span></div>
+<div class="tg"><div class="hi"><h3>Targeting: people, pages, or both</h3><p style="margin:0;font-size:15px">Optimized targeting is on by default. With it on, your choices act as a starting point and Google looks for more people likely to convert.</p></div>
+<div><h3>Choose the people</h3><ul><li>Past site visitors (remarketing)</li><li>In-market: shopping for running shoes now</li><li>Interests, such as running fans</li><li>Demographics, such as age or gender</li></ul></div>
+<div><h3>Choose the pages</h3><ul><li>Topics: any page about running</li><li>Keywords: pages that mention trail races</li><li>Placements: a specific site, app or channel you name</li></ul></div></div>
+<h3>One set of assets, resized to fit</h3>
+<p class="small">Yellow outlines mark the ads. Drawn page showing common banner sizes in pixels.</p>
+<div class="site"><div class="top"><div class="b" style="max-width:728px;height:90px;margin:auto;align-items:center"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" style="width:34%;height:100%;flex:none"><use href="#shot"/></svg><div style="padding:6px 12px;flex:1"><b style="font-size:17px">Trail shoes built for mud</b><br>Northline Running</div><span class="btn" style="margin:0 12px 0 0">Shop</span></div><p class="sz" style="text-align:center">728 x 90 leaderboard (320 x 50 on phones)</p></div>
+<div><h4>Ten muddy trails worth the drive this spring</h4><div class="ln"></div><div class="ln"></div><div class="ln" style="width:82%"></div><div class="b" style="margin:18px 0 6px;align-items:center"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" style="width:110px;height:110px;flex:none"><g transform="translate(-12 14)"><use href="#shot2"/></g></svg><div style="padding:10px 14px"><b style="font-size:16px">Keep your footing on wet rock</b><br>Free 60 day returns<br><small>Sponsored · Northline</small></div></div><p class="sz" style="margin-bottom:18px">Native: blends with the article layout</p><div class="ln"></div><div class="ln"></div><div class="ln" style="width:64%"></div></div>
+<div class="side"><div class="b" style="flex-direction:column;height:250px"><svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid slice" style="width:100%;flex:1"><use href="#shot2"/></svg><div style="padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px"><b style="font-size:16px">Built for mud</b><span class="btn" style="margin:0">Shop now</span></div></div><p class="sz">300 x 250 rectangle</p></div></div>
+<p class="hi" style="padding:18px 20px;margin-top:32px"><b>Display is moving into Demand Gen.</b> Google opened a migration tool in June 2026. It says new Display campaigns will later be created only inside Demand Gen, and remaining eligible ones will be moved automatically. Its help page gave no date for either step as of late November 2026. You can still run on Display sites only.</p>
+<p class="small">See Google's own examples: <a href="https://support.google.com/google-ads/answer/9823397?hl=en">responsive display ad best practices</a>. Rules: <a href="https://support.google.com/google-ads/answer/2404191?hl=en">Display targeting</a>, <a href="https://support.google.com/google-ads/answer/10537509?hl=en">optimized targeting</a>, <a href="https://support.google.com/google-ads/answer/17090561?hl=en">specs</a>, <a href="https://support.google.com/google-ads/answer/17051545?hl=en-GB">move to Demand Gen</a></p>
+</section>
+<footer style="background:#101418;color:#f2f4f5"><h2 style="font-size:28px">In one breath</h2><p style="font-size:18px;margin-bottom:16px">Search answers people who are asking. Demand Gen creates interest in feeds and video. Display puts banners on the sites and apps people visit. Performance Max spreads one goal across all of it and lets Google decide.</p><p style="font-size:14px;margin:0;color:#aab3bc">Facts from Google Ads Help and business.google.com, reviewed December 2026. Ad drawings are original illustrations of a made-up shop.</p></footer>
+</body></html>
